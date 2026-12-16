@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/local.css">
+<style>
+:root{--ink:#1E2228;--cyan:#1FA9C4;--orange:#FF7A2F;--gray:#F2F4F5;--teal:#0B7489}
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow:hidden}body{width:1080px;height:1350px;overflow:hidden;background:var(--gray);font-family:"Reem Kufi";position:relative}
+.blob{position:absolute;border-radius:50%}
+.logo{position:absolute;top:36px;left:50%;transform:translateX(-50%)}
+h1{direction:rtl;position:absolute;top:98px;left:0;right:0;text-align:center;font-family:Lalezar;font-weight:400;font-size:98px;line-height:1.25;color:var(--ink)}
+h1 span{color:var(--cyan)}
+.card{direction:rtl;position:absolute;width:440px;height:270px;border-radius:40px;background:#fff;box-shadow:0 26px 54px rgba(30,34,40,.11),0 4px 12px rgba(30,34,40,.05)}
+.tile{position:absolute;left:16px;right:16px;top:14px;height:146px;border-radius:28px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tile svg{width:164px;height:164px}
+.t{position:absolute;right:32px;left:24px;top:168px;font-family:Lalezar;font-size:48px;line-height:1.2;color:var(--ink)}
+.s{position:absolute;right:32px;left:16px;top:226px;font-size:28px;font-weight:500;color:#5B636D;white-space:nowrap}
+.cta{direction:rtl;position:absolute;top:1178px;left:50%;transform:translateX(-50%);height:118px;border-radius:59px;background:var(--orange);color:#fff;display:flex;align-items:center;gap:22px;padding:0 54px;font-family:Lalezar;font-size:56px;white-space:nowrap;box-shadow:0 20px 48px rgba(255,122,47,.36)}
+.cta svg{width:66px;height:66px}
+.num{position:absolute;top:1318px;left:0;right:0}
+</style></head><body>
+<div class="blob" style="left:300px;top:-260px;width:1240px;height:1240px;background:radial-gradient(circle,#1FA9C4 0%,transparent 68%);opacity:.16"></div>
+<div class="blob" style="left:-520px;top:700px;width:1400px;height:1400px;background:radial-gradient(circle,#FF7A2F 0%,transparent 68%);opacity:.13"></div>
+
+<svg class="logo" width="120" height="62" viewBox="230 400 660 300"><path d="M250 590 C 320 400, 450 400, 500 530 S 650 690, 710 510" fill="none" stroke="#1FA9C4" stroke-width="92" stroke-linecap="round"/><path d="M785 440 L 875 495 L 785 550 Z" fill="#FF7A2F" stroke="#FF7A2F" stroke-width="30" stroke-linejoin="round"/></svg>
+
+<h1>وش نسوي <span>لمشروعك؟</span></h1>
+
+<!-- row 1 (RTL: first card on the right) -->
+<div class="card" style="right:80px;top:274px;transform:rotate(1.4deg)">
+  <div class="tile" style="background:#E2F4F8"><svg viewBox="0 0 200 200">
+    <rect x="40" y="22" width="120" height="156" rx="16" fill="#fff" stroke="#1E2228" stroke-width="7"/>
+    <rect x="54" y="36" width="92" height="70" rx="10" fill="#1FA9C4"/><circle cx="126" cy="54" r="9" fill="#fff"/>
+    <path d="M58 102 L86 72 L104 90 L116 80 L142 102 Z" fill="#0B7489"/>
+    <rect x="54" y="120" width="70" height="11" rx="5.5" fill="#1E2228"/><rect x="54" y="140" width="48" height="9" rx="4.5" fill="#9AA1A9"/>
+    <g transform="translate(146 150) rotate(-14)"><path d="M-30 -18 H18 L32 0 L18 18 H-30 Z" fill="#FF7A2F"/><circle cx="-18" cy="0" r="5" fill="#fff"/></g>
+  </svg></div>
+  <div class="t">تصاميم</div><div class="s">إعلانات وعروض لحسابك</div>
+</div>
+<div class="card" style="left:80px;top:280px;transform:rotate(-1.6deg)">
+  <div class="tile" style="background:#FFEDE2"><svg viewBox="0 0 200 200">
+    <rect x="16" y="56" width="168" height="88" rx="14" fill="#fff" stroke="#1E2228" stroke-width="6"/>
+    <g fill="#C9CED3"><rect x="26" y="64" width="10" height="7" rx="2"/><rect x="48" y="64" width="10" height="7" rx="2"/><rect x="70" y="64" width="10" height="7" rx="2"/><rect x="92" y="64" width="10" height="7" rx="2"/><rect x="114" y="64" width="10" height="7" rx="2"/><rect x="136" y="64" width="10" height="7" rx="2"/><rect x="158" y="64" width="10" height="7" rx="2"/>
+    <rect x="26" y="129" width="10" height="7" rx="2"/><rect x="48" y="129" width="10" height="7" rx="2"/><rect x="70" y="129" width="10" height="7" rx="2"/><rect x="92" y="129" width="10" height="7" rx="2"/><rect x="114" y="129" width="10" height="7" rx="2"/><rect x="136" y="129" width="10" height="7" rx="2"/><rect x="158" y="129" width="10" height="7" rx="2"/></g>
+    <rect x="26" y="80" width="48" height="42" rx="8" fill="#1FA9C4"/><rect x="86" y="80" width="40" height="42" rx="8" fill="#FF7A2F"/><rect x="138" y="80" width="40" height="42" rx="8" fill="#1E2228"/>
+    <line x1="112" y1="44" x2="112" y2="156" stroke="#FF7A2F" stroke-width="5" stroke-linecap="round"/><path d="M103 36 H121 L112 48 Z" fill="#FF7A2F"/>
+  </svg></div>
+  <div class="t">مونتاج</div><div class="s">قص وترتيب ولمسات</div>
+</div>
+
+<!-- row 2 -->
+<div class="card" style="right:80px;top:576px;transform:rotate(-1.2deg)">
+  <div class="tile" style="background:#FFEDE2"><svg viewBox="0 0 200 200">
+    <line x1="24" y1="164" x2="176" y2="164" stroke="#C9CED3" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="150" cy="100" r="22" fill="#FF7A2F"/>
+    <g transform="translate(100 128) rotate(22)"><rect x="-22" y="-22" width="44" height="44" rx="8" fill="#1E2228"/></g>
+    <g transform="translate(50 132) rotate(-8)"><path d="M-16 -26 L26 0 L-16 26 Z" fill="#1FA9C4" stroke="#1FA9C4" stroke-width="8" stroke-linejoin="round"/></g>
+    <path d="M40 60 Q 100 26 160 60" fill="none" stroke="#1FA9C4" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 12" opacity=".7"/>
+  </svg></div>
+  <div class="t">موشن جرافيك</div><div class="s">نصوص وأشكال تتحرك</div>
+</div>
+<div class="card" style="left:80px;top:570px;transform:rotate(1.5deg)">
+  <div class="tile" style="background:#E2F4F8"><svg viewBox="0 0 200 200" id="voice"></svg></div>
+  <div class="t">تعليق صوتي</div><div class="s">صوت يعرّف بمشروعك</div>
+</div>
+
+<!-- row 3 -->
+<div class="card" style="left:320px;top:868px;transform:rotate(0.9deg)">
+  <div class="tile" style="background:#FFEDE2"><svg viewBox="0 0 200 200">
+    <g transform="translate(52 66)"><rect x="-32" y="-32" width="64" height="64" rx="10" fill="#fff" stroke="#1E2228" stroke-width="5"/>
+      <rect x="-22" y="-22" width="13" height="13" rx="2" fill="#FF7A2F"/><rect x="-22" y="-7" width="13" height="13" rx="2" fill="#1E2228"/><rect x="-7" y="-22" width="13" height="13" rx="2" fill="#1E2228"/><rect x="8" y="8" width="13" height="13" rx="2" fill="#FF7A2F"/><rect x="-7" y="8" width="13" height="13" rx="2" fill="#1E2228"/><rect x="8" y="-22" width="13" height="13" rx="2" fill="#1E2228"/><rect x="-22" y="8" width="13" height="13" rx="2" fill="#FF7A2F"/><rect x="8" y="-7" width="13" height="13" rx="2" fill="#1E2228"/></g>
+    <rect x="84" y="24" width="80" height="160" rx="16" fill="#1E2228"/><rect x="91" y="36" width="66" height="136" rx="9" fill="#fff"/><rect x="98" y="44" width="34" height="8" rx="4" fill="#1FA9C4"/>
+    <g><rect x="98" y="62" width="52" height="28" rx="7" fill="#F2F4F5"/><rect x="103" y="68" width="16" height="16" rx="4" fill="#1FA9C4" opacity=".85"/><rect x="123" y="70" width="22" height="5" rx="2.5" fill="#1E2228"/><rect x="123" y="79" width="14" height="4" rx="2" fill="#9AA1A9"/></g>
+    <g><rect x="98" y="96" width="52" height="28" rx="7" fill="#E2F4F8"/><rect x="103" y="102" width="16" height="16" rx="4" fill="#FF7A2F" opacity=".85"/><rect x="123" y="104" width="22" height="5" rx="2.5" fill="#1E2228"/><rect x="123" y="113" width="14" height="4" rx="2" fill="#9AA1A9"/></g>
+    <g><rect x="98" y="130" width="52" height="28" rx="7" fill="#F2F4F5"/><rect x="103" y="136" width="16" height="16" rx="4" fill="#1FA9C4" opacity=".85"/><rect x="123" y="138" width="22" height="5" rx="2.5" fill="#1E2228"/><rect x="123" y="147" width="14" height="4" rx="2" fill="#9AA1A9"/></g>
+    <rect x="98" y="160" width="52" height="8" rx="4" fill="#FF7A2F"/>
+  </svg></div>
+  <div class="t">منيو إلكتروني</div><div class="s">يفتح بالباركود ويطلبون منه</div>
+</div>
+
+<div class="cta"><svg viewBox="0 0 100 100"><path d="M50 10 C27 10 10 26 10 46 c0 9 3 17 9 23 L14 90 l22 -9 c4 1 9 2 14 2 c23 0 40 -16 40 -37 S73 10 50 10Z" fill="#fff"/><circle cx="33" cy="46" r="6" fill="#FF7A2F"/><circle cx="50" cy="42" r="6" fill="#FF7A2F"/><circle cx="67" cy="46" r="6" fill="#FF7A2F"/></svg><span>كلّمنا واتساب</span><span style="font-family:Syne;font-weight:700;font-size:44px;direction:ltr;opacity:.95;margin-right:6px">055 348 3899</span></div>
+
+<script>
+// voice icon, static frame of the reel's animated mic
+(function(){
+  const lt=1.7, lvl=1, s=document.getElementById('voice'), NS='http://www.w3.org/2000/svg';
+  function wave(side,k){let d='';for(let i=0;i<=24;i++){const y=50+i*4.2;const a=(6+k*4)*lvl*(0.6+0.4*Math.sin(lt*9+k));const x=100+side*(46+k*18)+side*a*Math.sin(i/24*Math.PI*2+lt*6+k);d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}return d}
+  let h='';for(const k of [0,1]){h+=`<g opacity="${1-k*0.35}"><path d="${wave(1,k)}" fill="none" stroke="#1FA9C4" stroke-width="6" stroke-linecap="round"/><path d="${wave(-1,k)}" fill="none" stroke="#1FA9C4" stroke-width="6" stroke-linecap="round"/></g>`}
+  h+='<rect x="80" y="40" width="40" height="72" rx="20" fill="#1E2228"/><rect x="88" y="58" width="24" height="6" rx="3" fill="#FF7A2F"/><path d="M66 96 C 66 122, 84 134, 100 134 C 116 134, 134 122, 134 96" fill="none" stroke="#1E2228" stroke-width="8" stroke-linecap="round"/><path d="M100 134 V154 M82 156 H118" stroke="#1E2228" stroke-width="8" stroke-linecap="round"/>';
+  s.innerHTML=h;
+})();
+</script>
+</body></html>
